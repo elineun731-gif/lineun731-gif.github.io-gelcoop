@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GELCOOP Fortune - push the scoop and draw today's gelato fortune.">
+  <title>GELCOOP | FORTUNE</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="fortune-page">
+
+  <header class="gnb">
+    <a href="index.html" class="brand">GELCOOP</a>
+    <nav>
+      <ul class="menu">
+        <li><a href="shop.html">SHOP</a></li>
+        <li><a href="fortune.html" class="on">FORTUNE</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <section class="info">
+      <div class="info-col">
+        <h1 class="info-title">Fortune</h1>
+      </div>
+    </section>
+
+    <div class="fortune">
+
+      <!-- 랜덤 -->
+      <input type="radio" name="draw" id="idle" class="pick idle" checked>
+      <input type="radio" name="draw" id="shown" class="pick shown">
+
+      <div class="stage">
+        <!-- 자판기 -->
+        <div class="vending">
+          <img class="vending-img" src="IMG/fortune/fortune01.png" alt="Gelato vending machine">
+        </div>
+
+        <!-- 시작 전 네모창 -->
+        <p class="placeholder">YOUR FORTUNE WILL LAND HERE</p>
+
+        <!-- 이미지 -->
+        <div class="paper-wrap">
+          <img src="IMG/fortune/fortune02.png" alt="Fortune card: Raspberry gelato">
+          <img src="IMG/fortune/fortune03.png" alt="Fortune card: French Vanilla gelato">
+          <img src="IMG/fortune/fortune04.png" alt="Fortune card: Milk Chocolate gelato">
+          <img src="IMG/fortune/fortune05.png" alt="Fortune card: Mango gelato">
+          <img src="IMG/fortune/fortune06.png" alt="Fortune card: Coconut gelato">
+          <img src="IMG/fortune/fortune07.png" alt="Fortune card: Blueberry gelato">
+          <img src="IMG/fortune/fortune08.png" alt="Fortune card: Honey gelato">
+          <img src="IMG/fortune/fortune09.png" alt="Fortune card: Watermelon gelato">
+          <img src="IMG/fortune/fortune10.png" alt="Fortune card: Coffee gelato">
+          <img src="IMG/fortune/fortune11.png" alt="Fortune card: Banana gelato">
+        </div>
+
+        <!-- 반짝이 -->
+        <div class="sparkles" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- 내용 -->
+        <div class="results">
+          <div class="result">
+            <p class="r-no">No. 01 · RASPBERRY</p>
+            <p class="r-tag">Excitement · Passion · Playful energy</p>
+            <p class="r-msg">&ldquo;A sweet surprise is about to add a splash of color to your day.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 02 · FRENCH VANILLA</p>
+            <p class="r-tag">Basics · Stability · Steady sincerity</p>
+            <p class="r-msg">&ldquo;Simplicity holds the purest magic. Trust your steady pace.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 03 · MILK CHOCOLATE</p>
+            <p class="r-tag">Comfort · Kindness · Sweet rest</p>
+            <p class="r-msg">&ldquo;You deserve a little extra kindness today—especially from yourself.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 04 · MANGO</p>
+            <p class="r-tag">Luck · Radiance · Positive change</p>
+            <p class="r-msg">&ldquo;Golden opportunities are ripening right before your eyes.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 05 · COCONUT</p>
+            <p class="r-tag">Retreat · Serenity · Room to breathe</p>
+            <p class="r-msg">&ldquo;Take a deep breath. Calm waters are bringing good things your way.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 06 · BLUEBERRY</p>
+            <p class="r-tag">Wisdom · Mystery · Intuition</p>
+            <p class="r-msg">&ldquo;Follow your quiet intuition; it already knows the way.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 07 · HONEY</p>
+            <p class="r-tag">Fruition · Fate · Warm reward</p>
+            <p class="r-msg">&ldquo;Your patience is turning into something truly golden.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 08 · WATERMELON</p>
+            <p class="r-tag">Freshness · Release · Light joy</p>
+            <p class="r-msg">&ldquo;Let go of heavy thoughts and let the refreshing breeze in.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 09 · COFFEE</p>
+            <p class="r-tag">Inspiration · Awakening · New beginnings</p>
+            <p class="r-msg">&ldquo;A bold new idea is brewing. Stay awake to the possibilities.&rdquo;</p>
+          </div>
+          <div class="result">
+            <p class="r-no">No. 10 · BANANA</p>
+            <p class="r-tag">Pure happiness · Smiles · Small luck</p>
+            <p class="r-msg">&ldquo;Small joys are waiting around the corner to make you smile.&rdquo;</p>
+          </div>
+
+          <!-- shop 이동 -->
+          <div class="buys">
+            <a class="buy" href="shop.html#shop-raspberry">BUY RASPBERRY &middot; 5,800 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-french-vanilla">BUY FRENCH VANILLA &middot; 5,500 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-milk-chocolate">BUY MILK CHOCOLATE &middot; 5,800 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-mango">BUY MANGO &middot; 6,000 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-coconut">BUY COCONUT &middot; 5,800 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-blueberry">BUY BLUEBERRY &middot; 6,000 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-honey">BUY HONEY &middot; 6,200 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-watermelon">BUY WATERMELON &middot; 5,800 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-coffee">BUY COFFEE &middot; 5,800 KRW <i aria-hidden="true">&rarr;</i></a>
+            <a class="buy" href="shop.html#shop-banana">BUY BANANA &middot; 5,500 KRW <i aria-hidden="true">&rarr;</i></a>
+          </div>
+        </div>
+
+        <!-- 룰렛 점 -->
+        <div class="dots" aria-hidden="true">
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+        </div>
+
+        <!-- 설명 -->
+        <ol class="steps">
+          <li><b>01.</b><span>PICK A CAPSULE</span></li>
+          <li><b>02.</b><span>MEET TODAY'S FLAVOR</span></li>
+          <li><b>03.</b><span>READ YOUR FORTUNE</span></li>
+        </ol>
+
+        <!-- 버튼 -->
+        <aside class="side">
+          <p class="side-title">PUSH THE SCOOP</p>
+          <div class="tub">
+            <img src="IMG/fortune/fortune000.png" alt="Untouched gelato tub">
+            <img class="tub-after" src="IMG/fortune/fortune001.png" alt="Gelato tub with one scoop taken">
+            <label for="shown" class="tub-btn" title="Push to draw" aria-label="Push to draw"></label>
+          </div>
+          <div class="btn-slot">
+            <span class="btn off">TRY AGAIN</span>
+            <label for="idle" class="btn on">TRY AGAIN</label>
+          </div>
+          <p class="side-note">One push, one flavor, one fortune.<br>Pulled at random.</p>
+        </aside>
+      </div>
+
+
+      <!-- 영수증 -->
+      <a href="#receipt" class="to-receipt">Your receipt is printing below <i aria-hidden="true">&darr;</i></a>
+      <section class="receipt" id="receipt">
+        <div class="receipt-text">
+          <h2 class="receipt-title">No tax. No tip.<br><span>Just luck.</span></h2>
+          <p class="receipt-sub">Every draw prints a little receipt <br>with your lucky color, number and topping.<br>Total due: always 0 KRW.</p>
+        </div>
+
+        <div class="receipt-stage">
+          <div class="rc">
+            <div class="rc-paper">
+              <p class="rc-brand">GELCOOP</p>
+              <p class="rc-center">FORTUNE RECEIPT</p>
+              <p class="rc-center">SEOUL, KOREA</p>
+              <p class="rc-line">ORDER NO. 0001 / TABLE: LUCKY</p>
+
+              <div class="rc-body">
+                <p class="rc-wait">NO ORDER YET.<br>PUSH THE SCOOP.</p>
+                <div class="rc-items">
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x RASPBERRY GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>BERRY PINK</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>07</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>PISTACHIO</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>3:00 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>SPARKLY</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x FRENCH VANILLA GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>CREAM WHITE</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>01</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>CARAMEL DRIZZLE</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>9:00 AM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>CALM</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x MILK CHOCOLATE GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>COCOA BROWN</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>03</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>SEA SALT FLAKES</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>8:30 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>COZY</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x MANGO GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>SUNNY GOLD</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>12</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>COCONUT FLAKES</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>12:00 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>BRIGHT</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x COCONUT GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>SAND BEIGE</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>05</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>LIME ZEST</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>5:30 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>SERENE</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x BLUEBERRY GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>MIDNIGHT BLUE</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>06</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>FRESH MINT</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>10:10 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>INTUITIVE</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x HONEY GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>AMBER</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>09</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>BEE POLLEN</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>4:00 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>PATIENT</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x WATERMELON GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>MELON RED</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>08</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>MINT LEAF</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>2:15 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>BREEZY</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x COFFEE GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>ESPRESSO BLACK</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>11</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>COCOA NIBS</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>7:00 AM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>AWAKE</span></p>
+                  </div>
+                  <div class="rc-item">
+                    <p class="rc-row"><span>1 x BANANA GELATO</span><span>0</span></p>
+                    <p class="rc-row"><span>LUCKY COLOR</span><span>BUTTER YELLOW</span></p>
+                    <p class="rc-row"><span>LUCKY NUMBER</span><span>10</span></p>
+                    <p class="rc-row"><span>LUCKY TOPPING</span><span>CRUSHED WAFER</span></p>
+                    <p class="rc-row"><span>LUCKY TIME</span><span>1:30 PM</span></p>
+                    <p class="rc-row"><span>TODAY'S MOOD</span><span>SMILING</span></p>
+                  </div>
+                </div>
+              </div>
+
+              <p class="rc-row rc-total"><span>TOTAL</span><span>0 KRW</span></p>
+              <p class="rc-row"><span>PAID WITH</span><span>GOOD VIBES</span></p>
+              <div class="rc-barcode" aria-hidden="true"></div>
+              <p class="rc-center">THANK YOU. COME BACK TOMORROW.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <ul class="visual-foot">
+        <li>Fortune</li>
+        <li>Series 01</li>
+        <li>10 Capsules</li>
+        <li class="num">GELCOOP</li>
+      </ul>
+    </div>
+
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="footer-contact">
+      <p>CONTACT</p>
+      <p>+82 (02) 000-0000</p>
+      <p>hello@gelcoop.com</p>
+      <p>SEOUL, KOREA</p>
+    </div>
+    <p class="footer-logo">GELCOOP</p>
+    <ul class="footer-menu">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="shop.html">SHOP</a></li>
+      <li><a href="fortune.html">FORTUNE</a></li>
+    </ul>
+    <a href="#" class="to-top">BACK TO TOP <i aria-hidden="true">&uarr;</i></a>
+  </footer>
+
+</body>
+</html>
